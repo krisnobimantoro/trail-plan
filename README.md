@@ -9,4 +9,4 @@ Trail Plan 1.4.0 untuk Amazfit T-Rex 3 Pro 44 mm.
 2. Di aplikasi Zepp: halaman T-Rex 3 Pro > Developer Mode > ikon kanan atas > Scan.
 3. Pindai QR di atas dan tunggu sampai terpasang.
 
-Isi QR: `zpkd1://raw.githubusercontent.com/krisnobimantoro/trail-plan/main/TrailPlan-1.4.0-44mm.zip`
+Isi QR: `zpkd1://raw.githubusercontent.com/krisnobimantoro/trail-plan/main/TrailPlan-1.4.0-44mm-preview.zip`
